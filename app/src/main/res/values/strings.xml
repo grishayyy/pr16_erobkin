@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Erobkin_16</string>
+    <string name="Save">Save</string>
+    <string name="Load">Load</string>
+    <string name="pass">your password</string>
+    <string name="log">your login</string>
+</resources>
